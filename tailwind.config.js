@@ -7,34 +7,43 @@ export default {
   theme: {
     extend: {
       colors: {
-        navy: {
-          DEFAULT: '#0B1F3A',
-          light: '#132D52',
-          dark: '#071426',
+        ivory: {
+          DEFAULT: '#F5F0E8',
+          light: '#FAF7F2',
+          warm: '#EDE5D7',
         },
-        tealbrand: {
-          DEFAULT: '#0D9488',
-          dark: '#0F766E',
-          light: '#14B8A6',
-          soft: '#ECFDF5',
+        champagne: {
+          DEFAULT: '#D8C5A5',
+          light: '#E7DAC2',
+          dark: '#BFA782',
         },
-        gold: {
-          DEFAULT: '#C8A24D',
-          light: '#DFBE6F',
-          dark: '#A68334',
+        walnut: {
+          DEFAULT: '#604735',
+          light: '#7A5D47',
+          dark: '#3A2B20',
+          deep: '#241B14',
         },
-        surface: '#F4F7FA',
+        charcoal: {
+          DEFAULT: '#242321',
+          soft: '#4B4742',
+          muted: '#77716A',
+        },
+        gilded: {
+          DEFAULT: '#C29F5A',
+          light: '#D7BA7E',
+        },
       },
       fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
         display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
       },
       boxShadow: {
-        'soft': '0 10px 30px -10px rgba(11, 31, 58, 0.08)',
-        'elevated': '0 20px 50px -15px rgba(11, 31, 58, 0.16)',
-        'card': '0 4px 20px rgba(11, 31, 58, 0.05)',
-      }
+        'luxury': '0 24px 60px -20px rgba(36, 35, 33, 0.14)',
+        'luxury-hover': '0 32px 75px -18px rgba(96, 71, 53, 0.22)',
+        'glass': '0 8px 32px rgba(36, 35, 33, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.65)',
+        'subtle': '0 4px 20px -4px rgba(36, 35, 33, 0.06)',
+      },
     },
   },
   plugins: [],
-}
+};

@@ -35,7 +35,7 @@ export function BeforeAfterSlider({ beforeImage, afterImage, beforeLabel = 'Befo
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}
       onPointerLeave={handlePointerUp}
-      className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden select-none cursor-ew-resize shadow-elevated border border-slate-200 bg-slate-100 touch-none"
+      className="relative w-full aspect-[4/3] sm:aspect-[16/10] rounded-[28px] overflow-hidden select-none cursor-ew-resize shadow-luxury border border-champagne/50 bg-ivory-warm touch-none"
     >
       {/* After image (full background) */}
       <img
@@ -59,25 +59,25 @@ export function BeforeAfterSlider({ beforeImage, afterImage, beforeLabel = 'Befo
       </div>
 
       {/* Labels */}
-      <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-navy/85 backdrop-blur-sm text-white text-xs font-semibold pointer-events-none">
+      <div className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-charcoal/75 backdrop-blur-md text-ivory text-[11px] uppercase tracking-[0.12em] font-medium pointer-events-none border border-white/20">
         {beforeLabel}
       </div>
-      <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-tealbrand/90 backdrop-blur-sm text-white text-xs font-semibold pointer-events-none">
+      <div className="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-walnut/85 backdrop-blur-md text-ivory text-[11px] uppercase tracking-[0.12em] font-medium pointer-events-none border border-champagne/30">
         {afterLabel}
       </div>
 
       {/* Vertical Handle */}
       <div
-        className="absolute top-0 bottom-0 w-0.5 bg-white shadow-[0_0_12px_rgba(0,0,0,0.45)] pointer-events-none"
+        className="absolute top-0 bottom-0 w-0.5 bg-ivory shadow-[0_0_12px_rgba(36,27,20,0.45)] pointer-events-none"
         style={{ left: `${pos}%` }}
       >
-        <div className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-navy text-gold border-2 border-white shadow-xl flex items-center justify-center">
+        <div className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-walnut text-ivory border-2 border-ivory shadow-xl flex items-center justify-center">
           <MoveHorizontal className="w-5 h-5" />
         </div>
       </div>
 
       {/* Subtle Bottom Hint */}
-      <div className="absolute bottom-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-black/55 backdrop-blur-sm text-white text-[11px] font-medium pointer-events-none">
+      <div className="absolute bottom-3 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full bg-walnut-deep/60 backdrop-blur-sm text-ivory text-[11px] font-medium pointer-events-none border border-white/15">
         Drag to compare Before & After
       </div>
     </div>
